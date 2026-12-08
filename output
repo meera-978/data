@@ -1,0 +1,183 @@
+
+### 1\. Array Operations
+
+Sample Input
+
+```text
+5
+10 20 30 40 50
+3 25
+2
+40
+```
+
+Output
+
+```text
+Found
+10 25 30 40 50
+```
+
+Explanation: Insert 25 at position 3, delete the element at position 2, search for 40, then display.
+
+### 2\. Singly Linked List
+
+Sample Input
+
+```text
+10
+20
+10
+```
+
+Output
+
+```text
+20
+```
+
+Explanation:
+
+* Insert 10 at beginning.
+
+* Insert 20 at end.
+
+* Delete node containing 10.
+
+* Display remaining list.
+
+### 3\. Stack Using Array
+
+Sample Input
+
+```text
+10
+20
+30
+```
+
+Output
+
+```text
+Peek: 30
+Pop: 30
+Stack: 20 10
+```
+
+### 4\. Circular Queue
+
+Sample Input
+
+```text
+10
+20
+30
+```
+
+Output
+
+```text
+Deleted: 10
+Queue: 20 30
+```
+
+### 5\. Binary Tree Traversals
+
+Output
+
+```text
+Preorder: 1 2 3
+Inorder: 2 1 3
+Postorder: 2 3 1
+```
+
+![Tree Traversal - DFS Intro | Yeji ‘Callie’](https://images.openai.com/static-rsc-4/qKxRCP5D-o6znSLaAU1UY2DUN2QL45cMxDO_E-4BVZcBEFx6tQC3gIbTACNiANMQrV1OzyKJZRfvJDs-3UfhHaHuQmO6MQusELOpu5m-XJH9GC8uTCMQJGh9uy8mxzZfvbS8cs_SWxQFynplEb4mQHdsg1zCeG4ZUvtkyRIN_iEWZeXald2c8qdSmo4DQbwV?purpose=fullsize)
+
+### 6\. Binary Search Tree
+
+Sample Input
+
+```text
+3
+30 20 40
+20
+30
+```
+
+Output
+
+```text
+Found
+BST: 20 40
+```
+
+Explanation: Insert 30, 20, 40; search 20; delete 30; display the remaining BST.
+
+### 7\. BFS Using Adjacency Matrix
+
+Sample Input
+
+```text
+4
+0 1 1 0
+1 0 0 1
+1 0 0 1
+0 1 1 0
+0
+```
+
+Output
+
+```text
+0 1 2 3
+```
+
+### 8\. String Pattern Matching
+
+Sample Input
+
+```text
+ABABCABAB
+ABAB
+```
+
+Output
+
+```text
+Brute Force: 0 5
+KMP: 0 5
+```
+
+### 9\. Sorting Algorithms
+
+Sample Input
+
+```text
+5
+64 25 12 22 11
+```
+
+Output
+
+```text
+Bubble: 11 12 22 25 64
+Selection: 11 12 22 25 64
+Insertion: 11 12 22 25 64
+```
+
+### 10\. Searching Algorithms
+
+Sample Input
+
+```text
+5
+10 20 30 40 50
+30
+```
+
+Output
+
+```text
+Linear: Found
+Binary: Found
+```
