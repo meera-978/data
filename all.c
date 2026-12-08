@@ -18,19 +18,16 @@ void main()
   a[i]=a[i-1];
  a[p-1]=x;
  n++;
-
  // Delete
  cin>>p;
  for(i=p-1;i<n-1;i++)
   a[i]=a[i+1];
  n--;
-
  // Search
  cin>>x;
  for(i=0;i<n;i++)
   if(a[i]==x)
   { cout<<"Found"; break; }
-
  // Traverse
  for(i=0;i<n;i++)
   cout<<a[i]<<" ";
@@ -131,15 +128,12 @@ void main()
   cin>>x;
   if(top<9) s[++top]=x;
  }
-
  // Peek
  if(top==-1) cout<<"Empty";
  else cout<<"\nPeek: "<<s[top];
-
  // Pop
  if(top==-1) cout<<"Underflow";
  else cout<<"\nPop: "<<s[top--];
-
  // Display
  cout<<"\nStack: ";
  for(i=top;i>=0;i--)
@@ -147,11 +141,8 @@ void main()
  getch();
 }
 ```
-
 Input order: Three values to push.
-
 ### Program 4: Circular Queue
-
 Operations: Insert, Delete, Display.
 
 ```cpp
@@ -161,7 +152,6 @@ void main()
 {
  clrscr();
  int q[5],f=-1,r=-1,x,i;
-
  // Insert
  for(i=0;i<3;i++)
  {
@@ -184,7 +174,6 @@ void main()
   if(f==r) f=r=-1;
   else f=(f+1)%5;
  }
-
  // Display
  cout<<"\nQueue: ";
  if(f!=-1)
@@ -200,7 +189,6 @@ void main()
  getch();
 }
 ```
-
 Input order: Three values to insert.
 
 ### Program 5: Binary Tree Traversals
@@ -262,15 +250,10 @@ void main()
  getch();
 }
 ```
-
 Tree used: Root 1, left child 2, right child 3.
-
 ![K Sum Paths | Practice | GeeksforGeeks](https://images.openai.com/static-rsc-4/ik2yLMKLyOZscmSlnEvIfms-2-fsli5FLMjEYeRQNQ1wrRcNQnPrO6Ll9KdZHJukC121FXPI7hZjhmeHbpZIJ0UHM0EXENKLJ3ay3zt2qnoqKUUVaLQHrPOXAZdSG3FTmOLV9RMTlYES4LjEhNMsR_PjkV7gaCG8cyCxOuGlrQAYDuVgNXT9iB5v9Zg8aBIo?purpose=fullsize)
-
 ### Program 6: Binary Search Tree (BST)
-
 Operations: Insertion, Deletion, Searching, Display.
-
 ```cpp
 #include<iostream.h>
 #include<conio.h>
@@ -343,7 +326,6 @@ void main()
   cin>>x;
   root=insert(root,x);
  }
-
  cin>>x;
  if(search(root,x)) cout<<"Found";
  else cout<<"Not Found";
@@ -356,9 +338,7 @@ void main()
  getch();
 }
 ```
-
 Input order: Number of nodes, node values, search value, delete value.
-
 ### Program 7: BFS Using Adjacency Matrix
 
 Operations: Graph creation, Breadth First Search.
@@ -377,11 +357,9 @@ void main()
  for(i=0;i<n;i++)
   for(j=0;j<n;j++)
    cin>>a[i][j];
-
  cin>>s;
  q[r++]=s;
  v[s]=1;
-
  // BFS
  while(f<r)
  {
@@ -397,13 +375,9 @@ void main()
  getch();
 }
 ```
-
 Input order: Number of vertices, adjacency matrix, starting vertex (0-based).
-
 ### Program 8: String Pattern Matching
-
 Operations: Brute Force and KMP.
-
 ```cpp
 #include<iostream.h>
 #include<conio.h>
@@ -416,7 +390,6 @@ void main()
  cin>>s>>p;
  n=strlen(s);
  m=strlen(p);
-
  // Brute Force
  cout<<"Brute Force: ";
  for(i=0;i<=n-m;i++)
@@ -425,7 +398,6 @@ void main()
    if(s[i+j]!=p[j]) break;
   if(j==m) cout<<i<<" ";
  }
-
  // KMP LPS
  lps[0]=0;
  i=1; j=0;
@@ -438,7 +410,6 @@ void main()
   else
    lps[i++]=0;
  }
-
  // KMP Search
  cout<<"\nKMP: ";
  i=0; j=0;
@@ -446,7 +417,6 @@ void main()
  {
   if(s[i]==p[j])
   { i++; j++; }
-
   if(j==m)
   {
    cout<<i-j<<" ";
@@ -461,13 +431,9 @@ void main()
  getch();
 }
 ```
-
 Input order: Text string, pattern string.
-
 ### Program 9: Sorting Algorithms
-
-Operations: Bubble Sort, Selection Sort, Insertion Sort.
-
+Operations: Bubble Sort, Selection Sort, Insertion Sort
 ```cpp
 #include<iostream.h>
 #include<conio.h>
@@ -482,7 +448,7 @@ void main()
   cin>>a[i];
   b[i]=c[i]=d[i]=a[i];
  }
-
+ 
  // Bubble Sort
  for(i=0;i<n-1;i++)
   for(j=0;j<n-i-1;j++)
@@ -510,25 +476,21 @@ void main()
   }
   d[j+1]=t;
  }
-
  cout<<"\nBubble: ";
  for(i=0;i<n;i++) cout<<b[i]<<" ";
 
  cout<<"\nSelection: ";
  for(i=0;i<n;i++) cout<<c[i]<<" ";
-
  cout<<"\nInsertion: ";
  for(i=0;i<n;i++) cout<<d[i]<<" ";
  getch();
 }
 ```
-
 Input order: Number of elements, array elements.
 
 ### Program 10: Searching Algorithms
 
 Operations: Linear Search, Binary Search.
-
 ```cpp
 #include<iostream.h>
 #include<conio.h>
@@ -549,7 +511,6 @@ void main()
    break;
   }
  if(i==n) cout<<"Linear: Not Found";
-
  // Binary Search
  l=0; h=n-1;
  while(l<=h)
@@ -564,6 +525,5 @@ void main()
   else l=m+1;
  }
  if(l>h) cout<<"\nBinary: Not Found";
-
  getch();
 }
